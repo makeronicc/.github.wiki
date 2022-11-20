@@ -46,6 +46,7 @@ Notes from [Andy’s](https://macaw.social/@andypiper) talk at Makeroni Live, No
 - advanced web view
 - official apps
 - other apps (PWA and mobile/desktop)
+  - showed e.g. [Pinafore](https://pinafore.social) web app (works well on mobile)
   - https://macaw.social/@whatanerd@todon.eu/109376658284601107 
 - API
 

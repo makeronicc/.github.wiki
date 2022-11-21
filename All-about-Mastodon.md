@@ -50,6 +50,10 @@ Notes from [Andy’s](https://macaw.social/@andypiper) talk at Makeroni Live, No
   - https://macaw.social/@whatanerd@todon.eu/109376658284601107 
 - API
 
+
+***
+
+
 #### Reference links
 
 - https://axbom.com/fediverse/ About the Fediverse in general

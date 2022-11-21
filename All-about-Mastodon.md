@@ -54,7 +54,7 @@ Notes from [Andy’s](https://macaw.social/@andypiper) talk at Makeroni Live, No
 ***
 
 
-#### Reference links
+## Reference links
 
 - https://axbom.com/fediverse/ About the Fediverse in general
 - https://instances.social/ Find a Mastodon instance to suit your tastes

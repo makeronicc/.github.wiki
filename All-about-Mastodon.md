@@ -54,10 +54,11 @@ Notes from [Andy’s](https://macaw.social/@andypiper) talk at Makeroni Live, No
 ***
 
 
-## Reference links
+# Reference links
 
+- https://joinmastodon.org sign up / get started on the network
 - https://axbom.com/fediverse/ About the Fediverse in general
-- https://instances.social/ Find a Mastodon instance to suit your tastes
+- https://instances.social/ Find a Mastodon instance to suit your preferences
 - https://twitodon.com/ / https://fedifinder.glitch.me/ find your Twitter network, maybe
 - https://www.wired.com/story/how-to-get-started-use-mastodon/
 - https://wordsmith.social/elilla/a-futuristic-mastodon-introduction-for-2021 <- this is long but good

@@ -57,3 +57,5 @@ Notes from [Andy’s](https://macaw.social/@andypiper) talk at Makeroni Live, No
 - https://twitodon.com/ / https://fedifinder.glitch.me/ find your Twitter network, maybe
 - https://www.wired.com/story/how-to-get-started-use-mastodon/
 - https://wordsmith.social/elilla/a-futuristic-mastodon-introduction-for-2021 <- this is long but good
+- https://mastodon-embeds.glitch.me/ a testbed for demonstrating how to embed Mastodon content on web pages
+- https://hackaday.com/2022/11/09/moved-off-twitter-make-your-esp32-toot/ how to Toot from an ESP32

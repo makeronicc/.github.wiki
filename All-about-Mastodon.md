@@ -32,6 +32,7 @@ Notes from [Andy’s](https://macaw.social/@andypiper) talk at Makeroni Live, No
 - ActivityPub & WebFinger
 - blocking (policy)
 - moving instances
+  - I followed [this guide](https://codingitwrong.com/2022/10/10/migrating-a-mastodon-account.html) and it was fairly painless
 
 ### Other "Fediverse" services
 

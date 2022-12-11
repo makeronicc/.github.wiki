@@ -1,5 +1,7 @@
 Notes from [Andy’s](https://macaw.social/@andypiper) talk at Makeroni Live, Nov 20 2022 (Thank you for attending my 1 hour TED Talk...!)
 
+Short link to here: _[pipr.co/aboutmastodon](https://pipr.co/aboutmastodon)_
+
 # Introduction to Mastodon
 
 ## What is it (who / where / why)

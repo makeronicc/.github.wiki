@@ -38,9 +38,11 @@ Short link to here: _[pipr.co/aboutmastodon](https://pipr.co/aboutmastodon)_
 
 ### Other "Fediverse" services
 
-- PeerTube
-- Pixelfed
-- WriteFreely
+- PeerTube (video)
+- PixelFed (images)
+- WriteFreely (longform)
+- BookWyrm (reading catalogue)
+- [...]
 - "any" e.g WordPress
 
 ## Apps and access
